@@ -1,0 +1,25 @@
+# Compiled object files
+*.o
+
+# Generated dependency files
+*.d
+
+# Compiled executables
+/gps_monitor
+/test_nmea
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE configuration
+.vscode/
+
+# Temporary and backup files
+*.tmp
+*.bak
+*~
+
+# Private GPS recordings
+/gps_sample.nmea
